@@ -31,7 +31,7 @@ opérateur d'examen agréé.
 Parce que l'examen se passe en français. L'interface change de langue,
 mais les questions, les réponses et les panneaux gardent la formulation de
 l'examen. Vous pouvez afficher une traduction en plus petit sous le texte
-français — allemand, anglais, espagnol, italien, néerlandais ou polonais.
+français, en 14 langues, dont l'arabe, l'anglais, le turc et le portugais.
 Elle n'apparaît pas pendant un examen blanc, parce que le vrai examen n'en
 propose pas.
 
@@ -109,8 +109,8 @@ ANTS, the Ministère de l'Intérieur or any approved examination operator.
 
 Because the exam is in French. The interface is translated; the questions,
 answers and road signs keep the exam's own wording. You can show a
-translation underneath in German, English, Spanish, Italian, Dutch or
-Polish. It is hidden during mock exams, as in the real test.
+translation underneath in 14 languages, including Arabic, English, Turkish
+and Portuguese. It is hidden during mock exams, as in the real test.
 
 ### Managing or cancelling Premium
 
